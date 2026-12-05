@@ -1,4 +1,4 @@
-# Misterios y Leyendas de Jaén
+# M&L Jaén
 
 App cultural sobre leyendas, lugares e historias de Jaén.
 
