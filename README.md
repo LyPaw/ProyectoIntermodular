@@ -1,3 +1,11 @@
+
+
+
+<p align="center">
+  <img width="500" height="500" alt="Emblema de la Catedral de Jaén" src="https://github.com/user-attachments/assets/a713c440-01e1-4e0b-86e7-45dc9032ae9f" />
+</p>
+
+
 # M&L Jaén
 
 App cultural sobre leyendas, lugares e historias de Jaén.
